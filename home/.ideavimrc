@@ -1,0 +1,44 @@
+" leader key
+let mapleader = " "
+
+" general settings
+set surround
+set visualbell
+set noerrorbells
+set ignorecase
+set smartcase
+set number
+set relativenumber
+set incsearch
+set hlsearch
+
+" vim remaps
+nnoremap J mzJ`z
+nnoremap <D-d> <C-d>zz
+nnoremap <D-u> <C-u>zz
+nnoremap { {zz
+nnoremap } }zz
+nnoremap N Nzz
+nnoremap n nzz
+nnoremap G Gzz
+nnoremap gg ggzz
+nnoremap gd gdzz
+nnoremap <C-i> <C-i>zz
+nnoremap <C-o> <C-o>zz
+nnoremap % %zz
+nnoremap * *zz
+nnoremap # #zz
+
+nnoremap <leader>n :action NewFile<CR>
+nnoremap <leader>f :action GotoFile<CR>
+nnoremap <leader>w ysiw"
+nnoremap <leader>ts :%s/\t/    /g<CR>
+nnoremap <D-F6> :action Annotate<CR>
+
+xnoremap p P
+xnoremap <D-d> <C-d>zz
+xnoremap <D-u> <C-u>zz
+xnoremap <D-j> :m '>+1<CR>gv=gv
+xnoremap <D-k> :m '<-2<CR>gv=gv
+
+inoremap <D-v> <C-r>+

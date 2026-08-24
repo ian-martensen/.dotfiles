@@ -1,0 +1,500 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+{
+  "debugger": {
+    "button": false,
+    "dock": "bottom",
+  },
+  "cli_default_open_behavior": "existing_window",
+  "agent": {
+    "dock": "right",
+    "favorite_models": [],
+    "model_parameters": [],
+  },
+  "diff_view_style": "split",
+  "text_rendering_mode": "platform_default",
+  "remove_trailing_whitespace_on_save": false,
+  "vim": {
+    "use_system_clipboard": "never",
+  },
+  "agent_buffer_font_size": 20.0,
+  "agent_ui_font_size": 14.0,
+  "disable_ai": true,
+  "terminal": {
+    "button": false,
+    "font_size": 17.0,
+    "default_height": 9999,
+    "default_width": 9999,
+    "dock": "bottom",
+    "copy_on_select": true,
+    "blinking": "off",
+    "line_height": "standard",
+    "flexible": false,
+    "minimum_contrast": 20,
+  },
+  "outline_panel": {
+    "dock": "left",
+    "git_status": true,
+    "file_icons": true,
+    "default_width": 800,
+  },
+  "bottom_dock_layout": "contained",
+  "preview_tabs": {
+    "enabled": false,
+  },
+  "tabs": {
+    "show_diagnostics": "all",
+    "close_position": "right",
+    "file_icons": true,
+    "git_status": true,
+    "activate_on_close": "history",
+  },
+  "file_finder": {
+    "modal_max_width": "large",
+  },
+  "search": {
+    "center_on_match": true,
+    "button": true,
+  },
+  "git": {
+    // "hunk_style": "staged_hollow",
+    "hunk_style": "unstaged_hollow",
+    "blame": {
+      "show_avatar": false,
+    },
+    "inline_blame": {
+      "show_commit_summary": true,
+      "enabled": false,
+    },
+  },
+  "middle_click_paste": false,
+  "inlay_hints": {
+    "show_type_hints": false,
+    "show_background": false,
+    "enabled": false,
+  },
+  "selection_highlight": false,
+  "always_treat_brackets_as_autoclosed": true,
+  "use_autoclose": false,
+  "indent_guides": {
+    "enabled": false,
+    // "background_coloring": "disabled",
+    // "coloring": "fixed",
+    // "active_line_width": 0,
+    // "line_width": 0,
+  },
+  "preferred_line_length": 100,
+  "show_wrap_guides": true,
+  "minimap": {
+    "max_width_columns": 80,
+  },
+  "toolbar": {
+    "agent_review": false,
+    "selections_menu": true,
+    "quick_actions": false,
+    "breadcrumbs": false,
+  },
+  "gutter": {
+    "runnables": true,
+  },
+  "relative_line_numbers": "enabled",
+  "line_indicator_format": "long",
+
+  "vertical_scroll_margin": 8.0,
+  "scroll_beyond_last_line": "vertical_scroll_margin",
+  "minimum_contrast_for_highlights": 106.0,
+  "rounded_selection": true,
+  "current_line_highlight": "none",
+  "unnecessary_code_fade": 0.90,
+  "hide_mouse": "on_typing_and_action",
+  "cursor_shape": "bar",
+  // "hard_tabs": false,
+  // "tab_size": 4,
+  "cursor_blink": false,
+  "ui_font_family": "Monaspace Argon",
+  "ui_font_size": 20.0,
+  "buffer_line_height": "comfortable",
+  "buffer_font_weight": 300,
+  "vim_mode": true,
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+  },
+  // "line_ending": "enforce_crlf",
+  "buffer_font_size": 18.0,
+  "buffer_font_family": "Monaspace Argon",
+  // "buffer_font_family": "Monaspace Argon",
+  // "buffer_font_family": "Monaspace Neon",
+
+  // Fira Code
+  // "buffer_font_features": {
+  //   "calt": true, // Ligatures enable/disable
+  //   // "cv01": 2, // Alternate style - a
+  //   "ligatures": false,
+  //   "ss03": true, // Alternate style - &
+  //   "ss05": true, // Alternate style - @
+  // },
+
+  // Monaspace Argon
+  "buffer_font_features": {
+    "calt": false, // Texture healing
+    "cv01": 2, // Alternate style      => 0;             values: 1, 2, 3, 4
+    "cv02": false, // Alternate style  => 1;             values: true / false
+    "cv10": true, // Alternate style l => i;             values: true / false
+    "cv11": false, // Alternate style  => j, f, r, t;    values: true / false
+    "cv30": true, // Alternate height  => *;             values: true / false
+    "cv31": true, // Alternate style   => *              values: true / false
+    // "ss01": true, // set ==, !=, === ligatures
+    // "ss02": true, // set ==, !=, === ligatures
+    "cv32": false, // Alternate style * >=
+  },
+  // Monaspace Neon
+  // "buffer_font_features": {
+  //   "calt": true, // Texture healing
+  //   "cv01": 2, // Alternate style      => 0;             values: 1, 2, 3, 4
+  //   "cv02": false, // Alternate style  => 1;             values: true / false
+  //   "cv10": false, // Alternate style l => i;            values: true / false
+  //   "cv11": false, // Alternate style  => j, f, r, t;    values: true / false
+  //   "cv30": true, // Alternate height  => *;             values: true / false
+  //   "cv31": true, // Alternate style   => *              values: true / false
+  //   // "ss01": true, // set ==, !=, === ligatures
+  //   // "ss02": true, // set ==, !=, === ligatures
+  //   "cv32": false, // Alternate style * >=
+  // },
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "VSCode Dark Polished"
+  },
+  "restore_on_startup": "last_session",
+  "auto_update": true,
+  "base_keymap": "VSCode",
+  "collaboration_panel": { "dock": "left", "button": false },
+  "inline_code_actions": false,
+  "title_bar": {
+    "show_branch_status_icon": true,
+    "show_sign_in": false,
+    "show_menus": false,
+    "show_branch_name": true,
+    "show_onboarding_banner": false,
+    "show_project_items": true,
+    "show_user_picture": false,
+  },
+  "scrollbar": { "show": "auto" },
+  "tab_bar": {
+    "show_nav_history_buttons": false,
+    "show_tab_bar_buttons": false,
+  },
+  "project_panel": {
+    "button": true,
+    "hide_root": true,
+    "auto_fold_dirs": false,
+    "indent_size": 25.0,
+    "folder_icons": true,
+    "entry_spacing": "standard",
+    "hide_gitignore": false,
+    "default_width": 750,
+    "file_icons": true,
+    "dock": "left",
+  },
+  "git_panel": {
+    "group_by": "status",
+    "dock": "left",
+    "tree_view": true,
+    "sort_by_path": false,
+    "collapse_untracked_diff": false,
+    "status_style": "icon",
+    "default_width": 400,
+  },
+  "use_auto_surround": true,
+  "active_pane_modifiers": { "inactive_opacity": 0.7 },
+  "auto_signature_help": false,
+  "autosave": "off",
+  "close_on_file_delete": true,
+  "hover_popover_delay": 250,
+  // "centered_layout": {
+  //   "left_padding": 0.1,
+  //   "right_padding": 0.1,
+  // },
+  "diagnostics": {
+    "button": false,
+    "inline": {
+      "enabled": true,
+      "max_severity": null, // same values as the `diagnostics_max_severity` from the editor settings
+    },
+  },
+  //   // APPEARANCE ------------------------------------------------------------------------------
+  "icon_theme": {
+    "mode": "light",
+    "light": "Catppuccin Frappé",
+    "dark": "Catppuccin Frappé"
+  },
+  "wrap_guides": [100],
+  // THEME
+  "theme_overrides": {
+    "VSCode Dark Polished": {
+      // "syntax": {
+      //   "attribute": {
+      //     "color": "#DBC3C3FF",
+      //   },
+      //   "boolean": {
+      //     "color": "#D35476FF",
+      //   },
+      //   "comment": {
+      //     "color": "#665D5DFF",
+      //   },
+      //   "comment.doc": {
+      //     "color": "#665D5DFF",
+      //   },
+      //   "constant": {
+      //     "color": "#6EDBD0FF",
+      //   },
+      //   "constructor": {
+      //     "color": "#FFDA6EFF",
+      //   },
+      //   "enum": {
+      //     "color": "#96FED1FF",
+      //   },
+      //   "function": {
+      //     "color": "#F7E059",
+      //   },
+      //   "namespace": {
+      //     "color": "#96FED1FF",
+      //   },
+      //   "number": {
+      //     "color": "#61916dFF",
+      //   },
+      //   "operator": {
+      //     "color": "#fb4833ff",
+      //   },
+      //   "preproc": {
+      //     "color": "#FF8308FF",
+      //   },
+      //   "selector": {
+      //     "color": "#BDA133FF",
+      //   },
+      //   "string": {
+      //     "color": "#ffbf87",
+      //   },
+      //   "string.escape": {
+      //     "color": "#DBC0A7FF",
+      //   },
+      //   "string.regex": {
+      //     "color": "#FF9838FF",
+      //   },
+      //   "string.special": {
+      //     "color": "#D68DA0FF",
+      //   },
+      //   "string.special.symbol": {
+      //     "color": "#7E00FFFF",
+      //   },
+      //   "text.literal": {
+      //     "color": "#D16D6DFF",
+      //   },
+      //   "type": {
+      //     "color": "#96FED1FF",
+      //   },
+      //   "variant": {
+      //     "color": "#96FED1FF",
+      //   },
+      // },
+    },
+    "Gruvbox Dark Hard": {
+      "syntax": {
+        "attribute": {
+          "color": "#DBC3C3FF",
+        },
+        "boolean": {
+          "color": "#D35476FF",
+        },
+        "comment": {
+          "color": "#665D5DFF",
+        },
+        "comment.doc": {
+          "color": "#665D5DFF",
+        },
+        "constant": {
+          "color": "#6EDBD0FF",
+        },
+        "constructor": {
+          "color": "#FFDA6EFF",
+        },
+        "enum": {
+          "color": "#96FED1FF",
+        },
+        "function": {
+          "color": "#F7E059",
+        },
+        "namespace": {
+          "color": "#96FED1FF",
+        },
+        "number": {
+          "color": "#61916dFF",
+        },
+        "operator": {
+          "color": "#fb4833ff",
+        },
+        "preproc": {
+          "color": "#FF8308FF",
+        },
+        "selector": {
+          "color": "#BDA133FF",
+        },
+        "string": {
+          "color": "#ffbf87",
+        },
+        "string.escape": {
+          "color": "#DBC0A7FF",
+        },
+        "string.regex": {
+          "color": "#FF9838FF",
+        },
+        "string.special": {
+          "color": "#D68DA0FF",
+        },
+        "string.special.symbol": {
+          "color": "#7E00FFFF",
+        },
+        "text.literal": {
+          "color": "#D16D6DFF",
+        },
+        "type": {
+          "color": "#96FED1FF",
+        },
+        "variant": {
+          "color": "#96FED1FF",
+        },
+      },
+    },
+  },
+  "experimental.theme_overrides": {
+    "vim.normal.background": "#60967c",
+    "vim.normal.foreground": "#000000",
+    "vim.insert.background": "#d4935b",
+    "vim.insert.foreground": "#000000",
+    "vim.visual.background": "#7863ad",
+    "vim.visual.foreground": "#000000",
+    "vim.visual_line.background": "#c23e6e",
+    "vim.visual_line.foreground": "#000000",
+    "vim.visual_block.foreground": "#ba41b0",
+    "vim.visual_block.background": "#000000",
+
+    // "editor.wrap_guide": "#666666",
+    "editor.document_highlight.read_background": "#00000000",
+    "editor.document_highlight.write_background": "#00000000",
+    "editor.document_highlight.bracket_background": "#00000000",
+    "editor.background": "#1d1d1d",
+    "editor.gutter.background": "#1d1d1d",
+    "players": [
+      {
+        "cursor": "#ffffff",
+      },
+    ],
+  },
+  "max_tabs": 6,
+  // LSP SETTINGS ---------------------------------------------------------------------------
+  "languages": {
+    "Python": {
+      "format_on_save": "on",
+      "colorize_brackets": true,
+      "indent_guides": { "enabled": false },
+      "language_servers": [
+        // use the default configuration.
+        "ruff",
+        "pyrefly",
+        "!pyright",
+      ],
+    },
+    "HTML": {
+      "format_on_save": "off",
+    },
+    "JavaScript": {
+      "format_on_save": "off",
+    },
+  },
+  "lsp": {
+    "pyrefly": {
+      "binary": {
+        "path": "/Users/ian.martensen/.local/bin/pyrefly",
+        "arguments": ["lsp"],
+      },
+      "settings": {
+        "python": {
+          "pythonPath": ".venv/bin/python",
+        },
+        "pyrefly": {
+          "search_path": ["packages/pulse"],
+          "project_includes": ["."],
+          "project_excludes": ["**/__pycache__", "**/node_modules", "typings/__builtins__.pyi"],
+          // "search_path": ["./typings"],
+          "ignore_errors_in_generated_code": true,
+          "site_package_path": ["./typings"],
+          "infer_with_first_use": false,
+          "enabled_ignores": ["type", "pyrefly", "pyright"],
+          "python_version": "3.12.*",
+        },
+      },
+    },
+  },
+  // "pyright": {
+  //   "settings": {
+  //     "python": {
+  //       "analysis": {
+  //         "typeCheckingMode": "standard",
+  //         "autoSearchPaths": true,
+  //         "useLibraryCodeForTypes": true,
+  //         "diagnosticMode": "openFilesOnly",
+  //         "diagnosticSeverityOverrides": {
+  //           "reportMissingTypeStubs": "warning",
+  //           "reportUnknownVariableType": "information",
+  //         },
+  //       },
+  //     },
+  //   },
+  // },
+  // "lsp": {
+  //   "pyright": {
+  //     "settings": {
+  //       "pyright.analysis": {
+  //         "diagnosticMode": "openFilesOnly", // openFilesOnly OR workspace
+  //         "typeCheckingMode": "standard",
+  //         "stubPath": "./typings",
+  //         "autoImportCompletions": false,
+  //         "inlayHints": {
+  //           "callArgumentNames": true,
+  //         },
+  //         // "extraPaths": ["packages/nexus/src"],
+  //       },
+  //     },
+  //   },
+  // "basedpyright": {
+  //   "settings": {
+  //     "basedpyright.analysis": {
+  //       "diagnosticMode": "openFilesOnly", // openFilesOnly OR workspace
+  //       "typeCheckingMode": "standard",
+  //       "stubPath": "./typings",
+  //       "autoImportCompletions": false,
+  //       "inlayHints": {
+  //         "callArgumentNames": true,
+  //       },
+  //       "extraPaths": ["packages/nexus/src"],
+  //     },
+  //   },
+  // },
+  // "ty": {
+  //   "settings": {
+  //     "diagnosticMode": "openFilesOnly", // openFilesOnly OR workspace
+  //     "completions": {
+  //       "autoImport": false,
+  //       "words_min_length": 3,
+  //       "lsp_insert_mode": "replace",
+  //     },
+  //     "inlayHints": {
+  //       "callArgumentNames": true,
+  //     },
+  //   },
+  // },
+  // }
+}

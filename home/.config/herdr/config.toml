@@ -1,0 +1,40 @@
+onboarding = false
+
+[keys]
+prefix = "ctrl+b"
+
+switch_tab = ["prefix+1..9", "alt+1..9"]
+new_tab = ["prefix+c", "alt+n"]
+previous_tab = "prefix+p"
+edit_scrollback = ""
+open_worktree = "alt+o"
+
+split_vertical = "prefix+="
+split_horizontal = "prefix+minus"
+close_pane = "prefix+x"
+
+reload_config = "prefix+r"
+resize_mode = "prefix+shift+r"
+
+focus_pane_left = ["prefix+h", "alt+left"]
+focus_pane_right = ["prefix+l", "alt+right"]
+focus_pane_up = ["prefix+k", "alt+up"]
+focus_pane_down = ["prefix+j", "alt+down"]
+
+[theme]
+name = "vesper"
+auto_switch = false
+
+[ui]
+agent_panel_sort = "spaces"
+show_agent_labels_on_pane_borders = true
+status_indicators = "symbols"
+
+[ui.sidebar.agents]
+rows = [["state_text", "workspace", "tab"], ["agent"]]
+
+[ui.sidebar.spaces]
+rows = [["state_text", "workspace"], ["branch", "git_status"]]
+
+[ui.toast]
+delivery = "herdr"
