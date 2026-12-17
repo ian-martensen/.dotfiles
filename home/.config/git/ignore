@@ -1,0 +1,4 @@
+**/.claude/settings.local.json
+
+# Local scratch work from Claude sessions (never committed)
+.artifacts/

@@ -213,7 +213,7 @@ run = "move-node-to-workspace H"
 
 [[on-window-detected]]
 if.app-id = "dev.zed.Zed"
-run = "move-node-to-workspace J"
+run = ["move-node-to-workspace J", "layout accordion"]
 
 [[on-window-detected]]
 if.app-id = "com.mitchellh.ghostty"
@@ -224,8 +224,8 @@ if.app-id = "com.jetbrains.datagrip"
 run = "move-node-to-workspace L"
 
 [[on-window-detected]]
-if.app-id = "Microsoft Teams (PWA)"
-run = "move-node-to-workspace Y"
+if.app-id = "com.microsoft.teams2"
+run = ["move-node-to-workspace Y", "layout accordion"]
 
 [[on-window-detected]]
 if.app-id = "Reminders"

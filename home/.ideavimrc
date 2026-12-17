@@ -2,9 +2,6 @@
 let mapleader = " "
 
 " general settings
-set surround
-set visualbell
-set noerrorbells
 set ignorecase
 set smartcase
 set number

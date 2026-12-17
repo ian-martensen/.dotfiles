@@ -1,10 +1,94 @@
 {
-  "$schema" : "https:\/\/schema.linearmouse.app\/0.11.2",
+  "$schema" : "https:\/\/schema.linearmouse.app\/0.11.4",
   "schemes" : [
     {
-      "buttons" : {
-        "universalBackForward" : false
+      "if" : {
+        "device" : {
+          "category" : "mouse",
+          "productID" : "0xf508",
+          "productName" : "Xlite V3 Mini",
+          "vendorID" : "0x3554"
+        }
       },
+      "pointer" : {
+        "acceleration" : 0.45,
+        "disableAcceleration" : true
+      },
+      "scrolling" : {
+        "acceleration" : {
+          "vertical" : 1
+        },
+        "distance" : {
+          "vertical" : 1
+        },
+        "reverse" : {
+          "vertical" : true
+        },
+        "smoothed" : {
+          "vertical" : {
+            "enabled" : false
+          }
+        },
+        "speed" : {
+          "vertical" : 0
+        }
+      }
+    },
+    {
+      "if" : {
+        "app" : "com.apple.systempreferences",
+        "device" : {
+          "category" : "mouse",
+          "productID" : "0xf508",
+          "productName" : "Xlite V3 Mini",
+          "vendorID" : "0x3554"
+        }
+      },
+      "pointer" : {
+        "disableAcceleration" : true
+      },
+      "scrolling" : {
+        "acceleration" : {
+          "vertical" : 1.21
+        },
+        "distance" : {
+          "vertical" : "auto"
+        },
+        "modifiers" : {
+          "vertical" : {
+            "control" : {
+              "type" : "zoom"
+            }
+          }
+        },
+        "reverse" : {
+          "vertical" : true
+        },
+        "smoothed" : {
+          "vertical" : {
+            "enabled" : false
+          }
+        },
+        "speed" : {
+          "vertical" : 0
+        }
+      }
+    },
+    {
+      "if" : {
+        "app" : "net.imput.helium",
+        "device" : {
+          "category" : "mouse",
+          "productID" : "0xf508",
+          "productName" : "Xlite V3 Mini",
+          "vendorID" : "0x3554"
+        }
+      },
+      "pointer" : {
+        "acceleration" : 0.35
+      }
+    },
+    {
       "if" : {
         "device" : {
           "category" : "mouse",
@@ -15,46 +99,33 @@
         }
       },
       "pointer" : {
-        "acceleration" : 0.75,
-        "disableAcceleration" : true,
-        "speed" : 0.27
+        "acceleration" : 0.42,
+        "disableAcceleration" : true
       },
       "scrolling" : {
-        "modifiers" : {
-          "vertical" : {
-            "control" : {
-              "type" : "pinchZoom"
-            }
-          }
+        "reverse" : {
+          "vertical" : true
         }
-      }
-    },
-    {
-      "if" : {
-        "device" : {
-          "category" : "trackpad",
-          "productID" : "0x0",
-          "productName" : "Apple Internal Keyboard \/ Trackpad",
-          "serialNumber" : "HXMH89001N90000F98+B5FN",
-          "vendorID" : "0x0"
-        }
-      },
-      "pointer" : {
-        "disableAcceleration" : false
       }
     },
     {
       "if" : {
         "device" : {
           "category" : "mouse",
-          "productID" : "0xf50d",
-          "productName" : "LAMZU Pro 1K Receiver",
+          "productID" : "0xf507",
+          "productName" : "Xlite V3 Mini",
           "vendorID" : "0x3554"
         }
       },
       "pointer" : {
-        "acceleration" : 0.718,
-        "disableAcceleration" : true
+        "acceleration" : 0.38,
+        "disableAcceleration" : true,
+        "redirectsToScroll" : false
+      },
+      "scrolling" : {
+        "reverse" : {
+          "vertical" : true
+        }
       }
     }
   ]

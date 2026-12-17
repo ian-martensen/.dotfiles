@@ -1,0 +1,51 @@
+{
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
+  "permissions": {
+    "allow": [
+      "Bash(databricks jobs run-now *)"
+    ]
+  },
+  "model": "opus",
+  "worktree": {
+    "baseRef": "fresh"
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "npx -y ccstatusline@latest",
+    "padding": 0,
+    "refreshInterval": 10
+  },
+  "extraKnownMarketplaces": {
+    "cursor-plugins": {
+      "source": {
+        "source": "github",
+        "repo": "cursor/plugins"
+      }
+    }
+  },
+  "outputStyle": "STE",
+  "promptCacheTtl": "1h",
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "medium"
+    },
+    "claude-sonnet-5-5": {
+      "effortLevel": "medium"
+    }
+  },
+  "promptSuggestionEnabled": false,
+  "awaySummaryEnabled": false,
+  "timeFormat": "auto",
+  "theme": "dark-ansi",
+  "editorMode": "vim",
+  "verbose": false,
+  "idleCompaction": false,
+  "autoScrollEnabled": true,
+  "showTurnDuration": true,
+  "enabledPlugins": {
+    "pstack@cursor-plugins": true
+  }
+}

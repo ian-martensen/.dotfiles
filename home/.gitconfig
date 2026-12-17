@@ -1,0 +1,8 @@
+[user]
+	name = Ian Martensen
+[credential]
+	helper = 
+	helper = /usr/local/share/gcm-core/git-credential-manager
+# Machine-specific settings (email, work credentials) live in ~/.gitconfig.local.
+[include]
+	path = ~/.gitconfig.local

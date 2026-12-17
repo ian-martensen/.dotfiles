@@ -1,12 +1,23 @@
-theme = Nvim Dark
+maximize
+theme = Monokai Classic
+
+# font-family = Monaspace Neon
+# font-family = Iosevka Fixed
+# font-family = Ioskeley Mono
+
+font-family = JetBrains Mono
+font-style = Regular
+font-size = 20
+
+# font-style = Extended
+
 window-padding-x = 50
 window-padding-y = 50
-font-family = Fira Code Medium
-font-size = 20
+
 cursor-style = block
 cursor-style-blink = false
 mouse-hide-while-typing
-maximize
+
 keybind = shift+enter=text:\x0a
 keybind = super+u=unbind
 keybind = super+d=unbind
